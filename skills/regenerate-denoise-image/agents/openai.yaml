@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regenerate Denoise Image"
+  short_description: "Regenerate noisy images as clean new versions"
+  default_prompt: "Use $regenerate-denoise-image to regenerate this noisy image as a clean low-noise version without modifying the original."
